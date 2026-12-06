@@ -1,4 +1,8 @@
-# lakshmi-bomb
+# Medusa JF-4 · Smith Chart Lab
+
+[Open the browser lab](https://lakshmi-bomb.vercel.app/) · **Run live probe** to see the probe move along the transmission line. The public simulator was checked; the optional Ollama tutor and Windows speech run locally.
+
+<img src="https://raw.githubusercontent.com/Thilakgovind/portfolio-/88202991d926fe52a58ab369329e964a9d7efd98/docs/showcase/medusa.jpg" alt="Interactive Smith chart showing load, probe path and matching points" width="440">
 
 Medusa JF-4 is an interactive Smith chart lab. The robot roams beside the chart in a shared 3D room. Play the guided example or move the probe manually to inspect a lossless transmission line and compare both single-stub matches.
 
